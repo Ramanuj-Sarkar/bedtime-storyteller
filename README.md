@@ -22,19 +22,46 @@ python -m evals.run_eval
 ## How it works
 
 ```mermaid
-flowchart LR
-    U[Listener's request] --> I[Intake<br/>category, age band,<br/>characters, safety]
-    I -->|unsafe or scary| R[Gentle reframe<br/>keeps what the child<br/>is excited about]
+flowchart TD
+    U["Listener's request"] --> I
+    PR[("Profile<br/>favourite characters<br/>local file, --child")] -. "chosen favourites join the request" .-> I
+    I["Intake<br/>category, age band,<br/>characters, safety"] -->|"unsafe or scary"| R["Gentle reframe<br/>keeps what the child<br/>is excited about"]
     R --> P
-    I --> P[Planner<br/>5-beat outline +<br/>repeated phrase]
-    P --> W[Storyteller<br/>category-specific prompt]
-    W --> J{Judge<br/>6-criterion rubric<br/>structured JSON}
-    J -->|fails and budget left| V[Reviser<br/>applies top 3 edits]
-    V --> J
-    J -->|passes, or best of 3| O[Story]
-    O --> F{Any changes?}
-    F -->|listener feedback| V
-    F -->|Enter| G[Goodnight]
+    I --> P["Planner<br/>5-beat outline +<br/>repeated phrase"]
+    P -->|"default"| W["Storyteller<br/>whole story"]
+    P -->|"--choose"| C["Choose your path<br/>see the second diagram"]
+    W --> Q
+    C --> Q
+    Q{"Judge: 6 criteria<br/>+ readability check<br/>pass?"}
+    Q -->|"no, budget left"| V["Reviser<br/>readability problems first,<br/>then the judge's top 3 edits"]
+    V --> Q
+    Q -->|"yes"| O["Story shown"]
+    Q -->|"no, and no budget left<br/>after 2 revisions"| B["Best draft of the 3<br/>passing first, then highest score"]
+    B --> O
+    O --> F{"Any changes?"}
+    F -->|"a change request"| M{"Path router<br/>does it ask for another<br/>option? or 'other'"}
+    M -->|"anything else"| V
+    M -->|"another option"| T["Retell the ending from the<br/>turning point, opening kept"]
+    T --> Q
+    F -->|"Enter"| G["Goodnight"]
+    G --> S["Remember characters<br/>story's, plus any the changes added<br/>never from a reframed request"]
+    S -.-> PR
+```
+
+With `--choose`, the story is told in two halves, and the child hears the first before the second exists. So the first half is checked before it is read aloud, because it cannot be changed afterwards:
+
+```mermaid
+flowchart TD
+    B["Brief + outline"] --> OW["Opening writer<br/>first three beats"]
+    OW --> OC{"Opening check<br/>safety 5, age fit 4+,<br/>readability"}
+    OC -->|"fails, budget left"| OR["Rewrite the opening<br/>from the notes"]
+    OR --> OC
+    OC -->|"still unsafe"| SW["Drop the choice<br/>tell the story straight through"]
+    OC -->|"safe"| FK["Fork writer<br/>a question and 2 to 3 short<br/>action options"]
+    FK --> CH["Child chooses<br/>options are remembered"]
+    CH --> EW["Ending writer<br/>opening is locked"]
+    EW --> J["Judge + readability<br/>the whole story,<br/>against the chosen path"]
+    SW --> J
 ```
 
 | Step        | What it does                                                                                                                         | Output                      | Effort |
@@ -44,16 +71,26 @@ flowchart LR
 | Storyteller | Writes from the outline with category guidance and an age-matched word count                                                         | text                        | medium |
 | Judge       | Scores age fit, safety, request fidelity, story arc, engagement and wind-down 1 to 5, quoting evidence, plus up to 3 edits           | `JudgeVerdict` (structured) | medium |
 | Reviser     | Applies the edits in order, changing only what they require                                                                          | text                        | medium |
+| Readability check | Not a model: sentence length and long-word share per age band, as a second signal beside the judge                            | `ReadabilityReport`         | none   |
+| Opening writer / opening check | With `--choose`: writes the first three beats, then checks them (safety 5, age fit 4+, readability) and rewrites before anyone hears them | text, `OpeningVerdict` | medium / low |
+| Fork writer | Writes one question and 2 to 3 short action options based on what the opening actually contains                                 | `StoryFork` (structured)    | low    |
+| Ending writer | Writes the ending from the child's choice; the opening is locked                                                                 | text                        | medium |
+| Path router | Decides whether a change request means "tell me another option's ending", so options are remembered rather than re-invented            | `PathRequest` (structured)  | low    |
+| Profile | Keeps favourite characters between nights in a private local file; a small check lists characters a change added (only if the changed story passed) | `AddedCharacters` (structured) | low |
 
 ## Design choices
 
 - **The judge is independent.** It never sees the storyteller's prompt or the outline, only the request and the story. It grades what a parent would see.
-- **The pass rule lives in code, not in the model.** `JudgeVerdict.passed` needs safety = 5 and every other score of at least 4. Scores are clamped to 1 to 5. The model scores, and the code decides.
-- **Bounded loop, best draft wins.** At most 2 judge-driven revisions. If no draft passes, the highest-scoring one is shown, so a weak revision never replaces a better earlier draft.
-- **Structured outputs, not JSON parsing.** Intake, planner and judge return Pydantic models through the API's structured outputs, so there is no fragile string parsing.
-- **Safety by reframing, not refusing.** "A monster that eats kids" becomes a gentle story about a monster who is shy, because a child who asks for a monster story should still get one.
+- **The pass rule lives in code, not in the model.** `JudgeVerdict.passed` needs safety = 5 and every other score of at least 4. Scores are clamped to 1 to 5. A draft passes only when the judge passes and the readability check (sentence length and long words, per age band, no model involved) passes too. The model scores, and the code decides.
+- **Bounded loop, best draft wins.** At most 2 judge-driven revisions. If no draft passes, the highest-scoring one is shown, so a weak revision never replaces a better earlier draft. That draft is shown even though it failed: the listener is not told (`--show-judge` shows the scores), and there is no separate safety floor, so a draft with safety 4 can be shown if its total is the highest. After a change request, only drafts written since that request compete, so an older, higher-scoring story can never replace the change the listener asked for.
+- **Structured outputs, not JSON parsing.** Intake, planner, judge, opening check, fork writer, path router and the added-character check all return Pydantic models through the API's structured outputs, so there is no fragile string parsing.
+- **Safety by reframing, not refusing.** "A monster that eats kids" becomes a gentle story about a monster who is shy, because a child who asks for a monster story should still get one. A request that needed a reframe is never remembered as a favourite.
 - **Listener feedback is judged too.** A change request is added to what the judge checks for fidelity, so "add a dragon" is verified rather than assumed.
 - **One place for the model.** `storyteller/llm.py` holds every model detail. Haiku 5.5 rejects non-default `temperature`, and thinking is on by default, so the wrapper sends no sampling parameters and keeps only text blocks. Everything else talks to a small `LLM` protocol, which is why the tests run offline with a fake.
+- **What the child hears cannot be taken back.** In `--choose` mode the first half is read aloud before the second exists, so it is checked first (safety 5, age fit 4+, readability) and rewritten if needed. If it stays unsafe, the choice is dropped and the story is told straight through, so the judge can still fix all of it. Opening and ending are then judged as one story.
+- **The child's name stays on this machine.** Favourites are kept in a private local file (`.profiles/profiles.json`, mode 0600, git-ignored). The name is never sent to the model, and only the characters a parent chooses to bring back join the request.
+- **The judge stays strict.** Calibration against a parent's ratings showed no story the judge passed that the parent would fail, but some it failed that the parent would accept. A strict judge costs a few extra revisions, which was judged better than letting a flaw through.
+- **One run is not evidence.** Identical code scored anywhere from 9 to 14 of 15, so changes are compared over repeated runs and called a difference only when the runs do not overlap.
 
 ## Evaluation
 
