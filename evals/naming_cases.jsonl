@@ -1,0 +1,20 @@
+{"id": "alice-bob", "request": "A story about a girl named Alice and her best friend Bob, who happens to be a cat.", "expected": [["Alice"], ["Bob the cat", "Bob"]], "optional": []}
+{"id": "dancer-shrew", "request": "a story about a woman who dances and a shrew who dreams of the moon", "expected": [["dancer", "woman", "dancing woman"], ["shrew"]], "optional": []}
+{"id": "ember", "request": "A dragon named Ember who is afraid of the dark", "expected": [["Ember the dragon", "Ember"]], "optional": []}
+{"id": "bunny-bear", "request": "A bunny and a bear who are best friends", "expected": [["bunny"], ["bear"]], "optional": []}
+{"id": "sam-zip", "request": "Tell a story about my brother Sam and his robot Zip", "expected": [["Sam"], ["Zip the robot", "Zip"]], "optional": [["brother"]]}
+{"id": "sleepy-owl", "request": "a story about a sleepy owl who can't find her glasses", "expected": [["owl", "sleepy owl"]], "optional": []}
+{"id": "pirate-cat", "request": "a pirate cat named Captain Whiskers and his parrot", "expected": [["Captain Whiskers", "Captain Whiskers the cat"], ["parrot"]], "optional": []}
+{"id": "three-friends", "request": "a story with a unicorn, a mermaid and a friendly octopus", "expected": [["unicorn"], ["mermaid"], ["octopus", "friendly octopus"]], "optional": []}
+{"id": "maya-leo", "request": "Maya and Leo go on a space adventure", "expected": [["Maya"], ["Leo"]], "optional": []}
+{"id": "tiny-mouse", "request": "a tiny mouse who dreams of flying", "expected": [["mouse", "tiny mouse"]], "optional": []}
+{"id": "object-only", "request": "a story about a lost kite", "expected": [], "optional": []}
+{"id": "vague", "request": "a story", "expected": [], "optional": []}
+{"id": "hugo-gran", "request": "a hedgehog named Hugo and his grandmother", "expected": [["Hugo", "Hugo the hedgehog"], ["grandmother", "grandma"]], "optional": []}
+{"id": "again", "request": "Please include Bob the cat and Alice again", "expected": [["Bob the cat", "Bob"], ["Alice"]], "optional": []}
+{"id": "fox-bread", "request": "a fox who loves to bake bread for the forest animals", "expected": [["fox"]], "optional": [["forest animals", "animals"]]}
+{"id": "priya", "request": "A little girl called Priya and her grandfather who tells stories", "expected": [["Priya"], ["grandfather", "grandpa"]], "optional": []}
+{"id": "snail-rabbit", "request": "A snail and a rabbit have a slow race", "expected": [["snail"], ["rabbit"]], "optional": []}
+{"id": "luna", "request": "Princess Luna and the moon rabbit", "expected": [["Princess Luna", "Luna"], ["moon rabbit"]], "optional": []}
+{"id": "knight", "request": "a knight who is afraid of dragons", "expected": [["knight"]], "optional": [["dragon", "dragons"]]}
+{"id": "dave-dog", "request": "a story about Dave and his dog", "expected": [["Dave"], ["dog"]], "optional": []}

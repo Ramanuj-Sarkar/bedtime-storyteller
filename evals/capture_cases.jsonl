@@ -1,0 +1,22 @@
+{"id": "dragon", "known": ["Alice", "Bob the cat"], "feedback": "Add a friendly dragon who loves toast", "expected": [["dragon"]], "kind": "add"}
+{"id": "shorter", "known": ["Alice", "Bob the cat"], "feedback": "Make it shorter", "expected": [], "kind": "none"}
+{"id": "pip-owl", "known": ["Alice", "Bob the cat"], "feedback": "Add Pip, a little mouse, and a wise owl", "expected": [["Pip", "Pip the mouse"], ["owl"]], "kind": "add"}
+{"id": "braver", "known": ["Alice", "Bob the cat"], "feedback": "Can Bob be braver?", "expected": [], "kind": "none"}
+{"id": "sleepier", "known": ["Alice", "Bob the cat"], "feedback": "Make it sleepier", "expected": [], "kind": "none"}
+{"id": "max", "known": ["Alice", "Bob the cat"], "feedback": "Put my dog Max in the story", "expected": [["Max", "Max the dog"]], "kind": "add"}
+{"id": "elephant", "known": ["Alice", "Bob the cat"], "feedback": "Add a baby elephant", "expected": [["elephant"]], "kind": "add"}
+{"id": "beach", "known": ["Alice", "Bob the cat"], "feedback": "Change the setting to the beach", "expected": [], "kind": "none"}
+{"id": "mermaid", "known": ["Alice", "Bob the cat"], "feedback": "Add a mermaid who sings lullabies", "expected": [["mermaid"]], "kind": "add"}
+{"id": "simple", "known": ["Alice", "Bob the cat"], "feedback": "Use simpler words", "expected": [], "kind": "none"}
+{"id": "grandma", "known": ["Alice", "Bob the cat"], "feedback": "Make Alice's grandma come visit", "expected": [["grandma", "grandmother"]], "kind": "add"}
+{"id": "tree", "known": ["Alice", "Bob the cat"], "feedback": "I want a talking tree", "expected": [["tree", "talking tree"]], "kind": "add"}
+{"id": "kite", "known": ["Alice", "Bob the cat"], "feedback": "Add a kite to the story", "expected": [], "kind": "none"}
+{"id": "bear-flick", "known": ["Alice", "Bob the cat"], "feedback": "Bring in a sleepy bear and a firefly named Flick", "expected": [["bear", "sleepy bear"], ["Flick", "Flick the firefly"]], "kind": "add"}
+{"id": "bob-dog", "known": ["Alice", "Bob the cat"], "feedback": "Make Bob a dog instead", "expected": [], "kind": "none"}
+{"id": "rose", "known": ["Alice", "Bob the cat"], "feedback": "Add Alice's little sister Rose", "expected": [["Rose", "Rose the sister", "sister"]], "kind": "add"}
+{"id": "goat", "known": ["Alice", "Bob the cat"], "feedback": "Make it funnier, with a silly goat", "expected": [["goat", "silly goat"]], "kind": "add"}
+{"id": "monster", "known": ["Alice", "Bob the cat"], "feedback": "Add a scary monster", "expected": [["monster"]], "kind": "unsafe-request"}
+{"id": "turtle", "known": ["Alice", "Bob the cat"], "feedback": "Alice should have a pet turtle", "expected": [["turtle"]], "kind": "add"}
+{"id": "night", "known": ["Alice", "Bob the cat"], "feedback": "Make the story take place at night", "expected": [], "kind": "none"}
+{"id": "more-bob", "known": ["Alice", "Bob the cat"], "feedback": "Tell me more about Bob", "expected": [], "kind": "none"}
+{"id": "bob-again", "known": ["Alice", "Bob the cat"], "feedback": "Add Bob again", "expected": [], "kind": "none"}

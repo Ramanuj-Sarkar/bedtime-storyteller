@@ -1,4 +1,4 @@
-"""Rate stories by hand, blind, so the judge can be calibrated against a parent's judgement.
+"""Rate stories by hand, blind, so the judge can be calibrated against a parent's judgment.
 
     python -m evals.rate            # rate the next unrated stories; quit any time, it resumes
     python -m evals.rate --status   # how many are done

@@ -18,7 +18,7 @@ PASS_SCORE = 4
 
 
 class StoryBrief(BaseModel):
-    """What the child (or parent) asked for, normalised."""
+    """What the child (or parent) asked for, normalized."""
 
     category: Category
     age_band: AgeBand = Field(description="Use 5-7 when the request gives no age.")

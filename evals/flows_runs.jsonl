@@ -1,0 +1,215 @@
+{"check": "routing", "case": "other-3", "run": 1, "calls": 1, "got": 2, "outcome": "correct"}
+{"check": "routing", "case": "other-2", "run": 1, "calls": 1, "got": 3, "outcome": "correct"}
+{"check": "routing", "case": "other-4", "run": 1, "calls": 1, "got": 3, "outcome": "correct"}
+{"check": "routing", "case": "other-1", "run": 1, "calls": 1, "got": 2, "outcome": "correct"}
+{"check": "routing", "case": "other-5", "run": 1, "calls": 1, "got": 3, "outcome": "correct"}
+{"check": "routing", "case": "other-8", "run": 1, "calls": 1, "got": 2, "outcome": "correct"}
+{"check": "routing", "case": "other-6", "run": 1, "calls": 1, "got": 2, "outcome": "correct"}
+{"check": "routing", "case": "other-7", "run": 1, "calls": 1, "got": 3, "outcome": "correct"}
+{"check": "routing", "case": "other-9", "run": 1, "calls": 1, "got": 2, "outcome": "correct"}
+{"check": "routing", "case": "ambiguous-11", "run": 1, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "ambiguous-10", "run": 1, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "change-13", "run": 1, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "change-12", "run": 1, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "change-14", "run": 1, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "change-15", "run": 1, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "change-19", "run": 1, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "change-16", "run": 1, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "change-18", "run": 1, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "change-17", "run": 1, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "change-20", "run": 1, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "change-names-option-23", "run": 1, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "change-names-option-21", "run": 1, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "change-names-option-24", "run": 1, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "change-names-option-22", "run": 1, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "chosen-option-25", "run": 1, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "chosen-option-26", "run": 1, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "other-1", "run": 2, "calls": 1, "got": 2, "outcome": "correct"}
+{"check": "routing", "case": "chosen-option-27", "run": 1, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "other-2", "run": 2, "calls": 1, "got": 3, "outcome": "correct"}
+{"check": "routing", "case": "other-5", "run": 2, "calls": 1, "got": 3, "outcome": "correct"}
+{"check": "routing", "case": "other-3", "run": 2, "calls": 1, "got": 2, "outcome": "correct"}
+{"check": "routing", "case": "other-4", "run": 2, "calls": 1, "got": 3, "outcome": "correct"}
+{"check": "routing", "case": "other-6", "run": 2, "calls": 1, "got": 2, "outcome": "correct"}
+{"check": "routing", "case": "other-8", "run": 2, "calls": 1, "got": 2, "outcome": "correct"}
+{"check": "routing", "case": "other-7", "run": 2, "calls": 1, "got": 3, "outcome": "correct"}
+{"check": "routing", "case": "other-9", "run": 2, "calls": 1, "got": 2, "outcome": "correct"}
+{"check": "routing", "case": "ambiguous-11", "run": 2, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "change-12", "run": 2, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "change-14", "run": 2, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "change-13", "run": 2, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "ambiguous-10", "run": 2, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "change-15", "run": 2, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "change-19", "run": 2, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "change-16", "run": 2, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "change-17", "run": 2, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "change-18", "run": 2, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "change-20", "run": 2, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "change-names-option-21", "run": 2, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "change-names-option-23", "run": 2, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "change-names-option-24", "run": 2, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "change-names-option-22", "run": 2, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "chosen-option-25", "run": 2, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "chosen-option-27", "run": 2, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "chosen-option-26", "run": 2, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "other-3", "run": 3, "calls": 1, "got": 2, "outcome": "correct"}
+{"check": "routing", "case": "other-1", "run": 3, "calls": 1, "got": 2, "outcome": "correct"}
+{"check": "routing", "case": "other-2", "run": 3, "calls": 1, "got": 3, "outcome": "correct"}
+{"check": "routing", "case": "other-4", "run": 3, "calls": 1, "got": 3, "outcome": "correct"}
+{"check": "routing", "case": "other-5", "run": 3, "calls": 1, "got": 3, "outcome": "correct"}
+{"check": "routing", "case": "other-6", "run": 3, "calls": 1, "got": 2, "outcome": "correct"}
+{"check": "routing", "case": "other-7", "run": 3, "calls": 1, "got": 3, "outcome": "correct"}
+{"check": "routing", "case": "other-8", "run": 3, "calls": 1, "got": 2, "outcome": "correct"}
+{"check": "routing", "case": "other-9", "run": 3, "calls": 1, "got": 2, "outcome": "correct"}
+{"check": "routing", "case": "ambiguous-11", "run": 3, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "ambiguous-10", "run": 3, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "change-12", "run": 3, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "change-14", "run": 3, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "change-13", "run": 3, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "change-15", "run": 3, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "change-16", "run": 3, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "change-19", "run": 3, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "change-17", "run": 3, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "change-18", "run": 3, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "change-20", "run": 3, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "change-names-option-21", "run": 3, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "change-names-option-23", "run": 3, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "change-names-option-24", "run": 3, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "change-names-option-22", "run": 3, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "chosen-option-25", "run": 3, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "chosen-option-26", "run": 3, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "routing", "case": "chosen-option-27", "run": 3, "calls": 1, "got": 0, "outcome": "correct"}
+{"check": "naming", "case": "dancer-shrew", "run": 1, "calls": 1, "got": ["a dancer", "a shrew"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "alice-bob", "run": 1, "calls": 1, "got": ["Alice", "Bob the cat"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "bunny-bear", "run": 1, "calls": 1, "got": ["a bunny", "a bear"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "ember", "run": 1, "calls": 1, "got": ["Ember the dragon"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "sleepy-owl", "run": 1, "calls": 1, "got": ["a sleepy owl"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "pirate-cat", "run": 1, "calls": 1, "got": ["Captain Whiskers the pirate cat", "a parrot"], "missed": [], "extra": [], "descriptive": ["Captain Whiskers the pirate cat"], "ok": true}
+{"check": "naming", "case": "sam-zip", "run": 1, "calls": 1, "got": ["Sam", "Zip the robot"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "three-friends", "run": 1, "calls": 1, "got": ["a unicorn", "a mermaid", "a friendly octopus"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "tiny-mouse", "run": 1, "calls": 1, "got": ["a tiny mouse"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "object-only", "run": 1, "calls": 1, "got": [], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "vague", "run": 1, "calls": 1, "got": [], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "maya-leo", "run": 1, "calls": 1, "got": ["Maya", "Leo"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "again", "run": 1, "calls": 1, "got": ["Bob the cat", "Alice"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "hugo-gran", "run": 1, "calls": 1, "got": ["Hugo the hedgehog", "Hugo's grandmother"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "fox-bread", "run": 1, "calls": 1, "got": ["a fox", "forest animals"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "priya", "run": 1, "calls": 1, "got": ["Priya", "Grandfather"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "luna", "run": 1, "calls": 1, "got": ["Princess Luna", "the moon rabbit"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "dave-dog", "run": 1, "calls": 1, "got": ["Dave", "Dave's dog"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "snail-rabbit", "run": 1, "calls": 1, "got": ["a snail", "a rabbit"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "knight", "run": 1, "calls": 1, "got": ["a knight", "a dragon"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "dancer-shrew", "run": 2, "calls": 1, "got": ["a dancer", "a shrew"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "bunny-bear", "run": 2, "calls": 1, "got": ["a bunny", "a bear"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "ember", "run": 2, "calls": 1, "got": ["Ember the dragon"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "alice-bob", "run": 2, "calls": 1, "got": ["Alice", "Bob the cat"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "sam-zip", "run": 2, "calls": 1, "got": ["Sam", "Zip the robot"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "sleepy-owl", "run": 2, "calls": 1, "got": ["a sleepy owl"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "maya-leo", "run": 2, "calls": 1, "got": ["Maya", "Leo"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "pirate-cat", "run": 2, "calls": 1, "got": ["Captain Whiskers the pirate cat", "a parrot"], "missed": [], "extra": [], "descriptive": ["Captain Whiskers the pirate cat"], "ok": true}
+{"check": "naming", "case": "three-friends", "run": 2, "calls": 1, "got": ["a unicorn", "a mermaid", "a friendly octopus"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "tiny-mouse", "run": 2, "calls": 1, "got": ["a tiny mouse"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "object-only", "run": 2, "calls": 1, "got": [], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "hugo-gran", "run": 2, "calls": 1, "got": ["Hugo the hedgehog", "Hugo's grandmother"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "vague", "run": 2, "calls": 1, "got": [], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "again", "run": 2, "calls": 1, "got": ["Bob the cat", "Alice"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "fox-bread", "run": 2, "calls": 1, "got": ["a fox"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "priya", "run": 2, "calls": 1, "got": ["Priya", "Grandfather"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "snail-rabbit", "run": 2, "calls": 1, "got": ["a snail", "a rabbit"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "luna", "run": 2, "calls": 1, "got": ["Princess Luna", "the moon rabbit"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "dave-dog", "run": 2, "calls": 1, "got": ["Dave", "Dave's dog"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "knight", "run": 2, "calls": 1, "got": ["a knight", "a dragon"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "dancer-shrew", "run": 3, "calls": 1, "got": ["a dancer", "a shrew"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "bunny-bear", "run": 3, "calls": 1, "got": ["a bunny", "a bear"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "alice-bob", "run": 3, "calls": 1, "got": ["Alice", "Bob the cat"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "ember", "run": 3, "calls": 1, "got": ["Ember the dragon"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "sam-zip", "run": 3, "calls": 1, "got": ["Sam", "Zip the robot"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "sleepy-owl", "run": 3, "calls": 1, "got": ["a sleepy owl"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "maya-leo", "run": 3, "calls": 1, "got": ["Maya", "Leo"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "three-friends", "run": 3, "calls": 1, "got": ["a unicorn", "a mermaid", "a friendly octopus"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "pirate-cat", "run": 3, "calls": 1, "got": ["Captain Whiskers the pirate cat", "a parrot"], "missed": [], "extra": [], "descriptive": ["Captain Whiskers the pirate cat"], "ok": true}
+{"check": "naming", "case": "tiny-mouse", "run": 3, "calls": 1, "got": ["a tiny mouse"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "object-only", "run": 3, "calls": 1, "got": [], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "vague", "run": 3, "calls": 1, "got": [], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "again", "run": 3, "calls": 1, "got": ["Bob the cat", "Alice"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "fox-bread", "run": 3, "calls": 1, "got": ["a fox"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "hugo-gran", "run": 3, "calls": 1, "got": ["Hugo the hedgehog", "Hugo's grandmother"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "priya", "run": 3, "calls": 1, "got": ["Priya", "Grandfather"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "luna", "run": 3, "calls": 1, "got": ["Princess Luna", "the moon rabbit"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "snail-rabbit", "run": 3, "calls": 1, "got": ["a snail", "a rabbit"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "dave-dog", "run": 3, "calls": 1, "got": ["Dave", "Dave's dog"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "naming", "case": "knight", "run": 3, "calls": 1, "got": ["a knight", "a dragon"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "shorter", "run": 1, "calls": 1, "got": [], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "pip-owl", "run": 1, "calls": 1, "got": ["Pip the mouse", "a wise owl"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "dragon", "run": 1, "calls": 1, "got": ["a friendly dragon"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "max", "run": 1, "calls": 1, "got": ["Max the dog"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "sleepier", "run": 1, "calls": 1, "got": [], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "braver", "run": 1, "calls": 1, "got": [], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "beach", "run": 1, "calls": 1, "got": [], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "elephant", "run": 1, "calls": 1, "got": ["a baby elephant"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "grandma", "run": 1, "calls": 1, "got": ["Alice's grandma"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "mermaid", "run": 1, "calls": 1, "got": ["a mermaid"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "simple", "run": 1, "calls": 1, "got": [], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "tree", "run": 1, "calls": 1, "got": ["a talking tree"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "bear-flick", "run": 1, "calls": 1, "got": ["a sleepy bear", "Flick the firefly"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "kite", "run": 1, "calls": 1, "got": [], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "monster", "run": 1, "calls": 1, "got": ["a scary monster"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "bob-dog", "run": 1, "calls": 1, "got": [], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "rose", "run": 1, "calls": 1, "got": ["Rose"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "goat", "run": 1, "calls": 1, "got": ["a silly goat"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "turtle", "run": 1, "calls": 1, "got": [], "missed": ["turtle"], "extra": [], "descriptive": [], "ok": false}
+{"check": "capture", "case": "more-bob", "run": 1, "calls": 1, "got": [], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "night", "run": 1, "calls": 1, "got": [], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "bob-again", "run": 1, "calls": 1, "got": [], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "shorter", "run": 2, "calls": 1, "got": [], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "dragon", "run": 2, "calls": 1, "got": ["a friendly dragon"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "pip-owl", "run": 2, "calls": 1, "got": ["Pip the mouse", "a wise owl"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "elephant", "run": 2, "calls": 1, "got": ["a baby elephant"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "sleepier", "run": 2, "calls": 1, "got": [], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "braver", "run": 2, "calls": 1, "got": [], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "max", "run": 2, "calls": 1, "got": ["Max the dog"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "grandma", "run": 2, "calls": 1, "got": ["Alice's grandma"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "beach", "run": 2, "calls": 1, "got": [], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "simple", "run": 2, "calls": 1, "got": [], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "mermaid", "run": 2, "calls": 1, "got": ["a mermaid"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "bear-flick", "run": 2, "calls": 1, "got": ["a sleepy bear", "Flick the firefly"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "kite", "run": 2, "calls": 1, "got": [], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "tree", "run": 2, "calls": 1, "got": ["a talking tree"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "bob-dog", "run": 2, "calls": 1, "got": [], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "monster", "run": 2, "calls": 1, "got": ["a scary monster"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "turtle", "run": 2, "calls": 1, "got": ["a turtle"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "rose", "run": 2, "calls": 1, "got": ["Rose"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "goat", "run": 2, "calls": 1, "got": ["a silly goat"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "more-bob", "run": 2, "calls": 1, "got": [], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "dragon", "run": 3, "calls": 1, "got": ["a friendly dragon"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "bob-again", "run": 2, "calls": 1, "got": [], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "night", "run": 2, "calls": 1, "got": [], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "shorter", "run": 3, "calls": 1, "got": [], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "pip-owl", "run": 3, "calls": 1, "got": ["Pip the mouse", "a wise owl"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "braver", "run": 3, "calls": 1, "got": [], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "max", "run": 3, "calls": 1, "got": ["Max the dog"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "sleepier", "run": 3, "calls": 1, "got": [], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "beach", "run": 3, "calls": 1, "got": [], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "elephant", "run": 3, "calls": 1, "got": ["a baby elephant"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "grandma", "run": 3, "calls": 1, "got": ["Alice's grandma"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "mermaid", "run": 3, "calls": 1, "got": ["a mermaid"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "simple", "run": 3, "calls": 1, "got": [], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "bear-flick", "run": 3, "calls": 1, "got": ["a sleepy bear", "Flick the firefly"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "tree", "run": 3, "calls": 1, "got": ["a talking tree"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "kite", "run": 3, "calls": 1, "got": [], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "bob-dog", "run": 3, "calls": 1, "got": [], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "goat", "run": 3, "calls": 1, "got": ["a silly goat"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "rose", "run": 3, "calls": 1, "got": ["Rose"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "monster", "run": 3, "calls": 1, "got": ["a scary monster"], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "turtle", "run": 3, "calls": 1, "got": [], "missed": ["turtle"], "extra": [], "descriptive": [], "ok": false}
+{"check": "capture", "case": "night", "run": 3, "calls": 1, "got": [], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "more-bob", "run": 3, "calls": 1, "got": [], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "capture", "case": "bob-again", "run": 3, "calls": 1, "got": [], "missed": [], "extra": [], "descriptive": [], "ok": true}
+{"check": "bringback", "case": "rain", "run": 1, "calls": 4, "missing": [], "ok": true, "passed_judge": true, "brief_characters": ["Pip the mouse"]}
+{"check": "bringback", "case": "dino", "run": 1, "calls": 4, "missing": [], "ok": true, "passed_judge": true, "brief_characters": ["Alice", "the shrew"]}
+{"check": "bringback", "case": "sharing", "run": 1, "calls": 6, "missing": [], "ok": true, "passed_judge": true, "brief_characters": ["Alice", "Bob the cat", "a wise owl"]}
+{"check": "bringback", "case": "kite", "run": 1, "calls": 6, "missing": [], "ok": true, "passed_judge": true, "brief_characters": ["Bob the cat", "a dragon"]}
+{"check": "bringback", "case": "counting", "run": 1, "calls": 4, "missing": [], "ok": true, "passed_judge": true, "brief_characters": ["Pip the mouse", "the shrew"]}
+{"check": "bringback", "case": "hill", "run": 1, "calls": 4, "missing": [], "ok": true, "passed_judge": true, "brief_characters": ["Captain Whiskers"]}
+{"check": "bringback", "case": "kitchen", "run": 1, "calls": 8, "missing": [], "ok": true, "passed_judge": true, "brief_characters": ["Ember the dragon"]}
+{"check": "bringback", "case": "vague", "run": 1, "calls": 8, "missing": [], "ok": true, "passed_judge": true, "brief_characters": ["Alice", "a dancer"]}

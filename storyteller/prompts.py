@@ -3,7 +3,7 @@
 Design notes:
 - Each role gets one job. The judge never sees the storyteller's instructions,
   so it grades the story against the request, not against what the writer was told.
-- Rules are stated as what to do, with the reason where it helps the model generalise.
+- Rules are stated as what to do, with the reason where it helps the model generalize.
 - Category guidance is a small lookup, so a new story type is one line, not a new prompt.
 """
 

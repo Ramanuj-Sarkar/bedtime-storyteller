@@ -34,7 +34,7 @@ LIMITS: dict[str, Limits] = {
 HARD_SYLLABLES = 3
 MIN_WORDS = 20  # below this the numbers mean nothing, so the check passes
 
-# A sentence ends at . ! ? (plus any closing quote or markdown mark), or at a line break.
+# A sentence ends at . ! ? (plus any closing quote or Markdown mark), or at a line break.
 _SENTENCE_END = re.compile(r"(?<=[.!?][\"'”’)*_])\s+|(?<=[.!?])\s+|\s*\n\s*")
 _WORD = re.compile(r"[A-Za-z]+(?:['’][A-Za-z]+)*")
 
@@ -84,7 +84,7 @@ def _words(sentence: str) -> list[str]:
 
 
 def _is_hard(word: str, sentence_start: bool) -> bool:
-    # A capitalised word mid-sentence is a name ("Cinderella"), which a child hears often, so skip it.
+    # A capitalized word mid-sentence is a name ("Cinderella"), which a child hears often, so skip it.
     if word[0].isupper() and not sentence_start:
         return False
     return count_syllables(word) >= HARD_SYLLABLES

@@ -68,9 +68,9 @@ flowchart LR
 
 ### Choose-your-path moment
 
-With `--choose` the CLI stops halfway and lets the child choose what happens next; without it the story is told straight through. It is opt-in because it is a different experience, not because it is worse (see below). The opening (outline beats 1-3) is written to end on an open moment; the model then offers two or three gentle options based on what was actually written; the child picks one; the ending is written around it. The judge scores the whole story, including a check that it honours the choice.
+With `--choose` the CLI stops halfway and lets the child choose what happens next; without it the story is told straight through. It is opt-in because it is a different experience, not because it is worse (see below). The opening (outline beats 1-3) is written to end on an open moment; the model then offers two or three gentle options based on what was actually written; the child picks one; the ending is written around it. The judge scores the whole story, including a check that it honors the choice.
 
-Because the child has already heard the opening, revisions rewrite **only the ending**, with the opening kept word for word, and the choice is kept through any later revision. If the listener asks for a change afterwards, the whole story is open again. If no usable choices come back, the story is simply told straight through. Readability is measured on the ending only, since that is the part that can still change.
+Because the child has already heard the opening, revisions rewrite **only the ending**, with the opening kept word for word, and the choice is kept through any later revision. If the listener asks for a change afterward, the whole story is open again. If no usable choices come back, the story is simply told straight through. Readability is measured on the ending only, since that is the part that can still change.
 
 **The opening is checked before the child hears it.** Because the opening is read aloud and then locked, `vet_opening` checks it first, on safety and age fit (a separate `OpeningVerdict`, same bar as the full judge: safety 5, age fit 4+) and the readability limits, and rewrites it from the notes if it fails, up to the revision budget. The best attempt wins. If the opening is still not safe after its rewrites, the story is **not** offered with a choice and nothing is shown early: it is told straight through and judged as a whole, as without `--choose`. A weak age fit alone does not remove the choice.
 
@@ -128,6 +128,12 @@ Planted bad stories caught by the judge: **3/3**.
 
 One run of 15 stories is a coin flip: identical code scored 9 to 14 of 15. `python -m evals.compare` tells each story several times in each mode (`straight` and `choose`), saves every result as it finishes (so an interrupted run resumes), and writes `evals/compare.md` with passes per run, the mean and range, average revisions, average model calls per story, and per-request pass counts. It says in plain words when two modes' runs overlap, meaning the gap is noise. Use `--runs 5`, `--modes choose`, `--limit 3` for a smoke test, or `--report-only` to rebuild the report with no API calls. The full default (3 runs of both modes) is roughly 800 model calls, and it asks first. Each result also keeps, for every draft, which criteria failed, the judge's quoted evidence and where that sentence sits (the opening the child already heard, the ending, or unclear), plus what the opening check said on each try; the report's "Why stories failed" section counts these. Results saved before this was added have only pass or fail, so run with `--fresh`, or with `--results FILE --report FILE` to keep the old ones, to collect details.
 
+### Evals for the newer flows
+
+`python -m evals.flows` scores four things in code, with no judge, from small labelled sets (`evals/routing_cases.jsonl`, `naming_cases.jsonl`, `capture_cases.jsonl`, `bringback_cases.jsonl`): whether plain-words feedback is routed to the right "other" ending without taking ordinary changes for path requests; whether intake writes short character names; whether the check on a requested change lists exactly the characters it adds; and whether favourites handed to the writer appear in the finished story. The first three repeat 3 times (about 215 cheap calls in all); the story check is 8 stories. Results are saved as they finish, so an interrupted run resumes; the report is `evals/flows.md`.
+
+First run: routing 81/81, naming 60/60, capture 64/66, favourites present 14/14. These sets are mostly at the ceiling, so treat them as regression guards, not proof of quality. The labels and phrases were written by the same assistant that built the flows, and the routing phrases resemble the prompt's own examples. The one real gap found: "Alice should have a pet turtle" was missed in 2 of 3 runs.
+
 ## Project layout
 
 ```
@@ -140,7 +146,7 @@ storyteller/
   readability.py         sentence-length and word-difficulty check per age band
   memory.py              favourite characters kept between nights, per child
   cli.py                 interactive terminal loop with listener feedback
-evals/                   requests, planted bad stories, eval runner,
+evals/                   requests, planted bad stories, eval runner, flow evals (flows.py),
                          calibration set, rating tool (rate.py), judge-vs-parent report (calibrate.py)
 tests/                   offline tests with a scripted fake LLM
 ```
